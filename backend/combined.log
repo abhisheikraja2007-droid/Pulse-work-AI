@@ -33,3 +33,73 @@
   level: 'info',
   timestamp: '2026-12-08T09:27:21.574Z'
 }
+{
+  message: 'POST /api/auth/register 400 52 - 4.684 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.034Z'
+}
+{
+  message: 'GET /api/users 200 163 - 1.363 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.042Z'
+}
+{
+  message: 'POST /api/auth/register 400 52 - 12.847 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.062Z'
+}
+{
+  message: 'GET /api/users/999999 404 28 - 0.807 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.066Z'
+}
+{
+  message: 'POST /api/users 400 60 - 0.474 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.091Z'
+}
+{
+  message: 'POST /api/users 201 252 - 0.458 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.099Z'
+}
+{
+  message: 'PUT /api/users/3 200 145 - 1.048 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.109Z'
+}
+{
+  message: 'DELETE /api/users/3 200 211 - 0.646 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.114Z'
+}
+{
+  message: 'GET /api/users/3 404 28 - 0.767 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.118Z'
+}
+{
+  message: 'POST /api/auth/register 201 232 - 327.224 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.412Z'
+}
+{
+  message: 'POST /api/auth/login 401 39 - 269.171 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.684Z'
+}
+{
+  message: 'POST /api/auth/login 200 412 - 178.211 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.865Z'
+}
+{
+  message: 'GET /api/tasks 401 28 - 1.094 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.871Z'
+}
+{
+  message: 'GET /api/tasks 200 2 - 37.687 ms',
+  level: 'info',
+  timestamp: '2026-12-08T15:36:02.911Z'
+}
