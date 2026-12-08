@@ -1,0 +1,35 @@
+{
+  message: 'POST /api/auth/register 400 52 - 6.312 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:20.972Z'
+}
+{
+  message: 'POST /api/auth/register 400 52 - 1.845 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:20.983Z'
+}
+{
+  message: 'POST /api/auth/register 201 232 - 212.874 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:21.199Z'
+}
+{
+  message: 'POST /api/auth/login 401 39 - 175.585 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:21.377Z'
+}
+{
+  message: 'POST /api/auth/login 200 412 - 161.213 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:21.541Z'
+}
+{
+  message: 'GET /api/tasks 401 28 - 0.610 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:21.545Z'
+}
+{
+  message: 'GET /api/tasks 200 2 - 26.803 ms',
+  level: 'info',
+  timestamp: '2026-12-08T09:27:21.574Z'
+}
