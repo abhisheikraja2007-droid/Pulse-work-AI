@@ -1,4 +1,6 @@
 import express from "express";
+import cluster from "cluster";
+import os from "os";
 import taskRouter from './routes/tasks.js'
 import userRouter from "./routes/users.js";
 import authRouter from "./routes/auth.js"
@@ -72,12 +74,24 @@ app.get("/", (req, res) => {
 // })
 
 
-mongoose.connect(process.env.MONGO_URL).then(() => {
-    console.log("MongoDB connected");
-    server.listen(3000, () => {
-        console.log(`API running at http://localhost:3000`);
+if (cluster.isPrimary) {
+    const numCPUs = os.cpus().length;
+    console.log(`Primary ${process.pid} is running. Forking ${numCPUs} workers...`);
+    for (let i = 0; i < numCPUs; i++) {
+        cluster.fork();
+    }
+    cluster.on("exit", (worker) => {
+        console.log(`Worker ${worker.process.pid} died. Restarting...`);
+        cluster.fork();
     });
-}).catch((error) => {
-    console.error("Could not start the application:", error.message);
-    process.exit(1)
-})
+} else {
+    mongoose.connect(process.env.MONGO_URL).then(() => {
+        console.log(`Worker ${process.pid} connected to MongoDB`);
+        server.listen(3000, () => {
+            console.log(`Worker ${process.pid} running API at http://localhost:3000`);
+        });
+    }).catch((error) => {
+        console.error("Could not start the application:", error.message);
+        process.exit(1);
+    });
+}
