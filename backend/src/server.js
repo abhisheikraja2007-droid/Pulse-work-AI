@@ -75,7 +75,7 @@ app.get("/", (req, res) => {
 
 
 if (cluster.isPrimary) {
-    const numCPUs = os.cpus().length;
+    const numCPUs = process.env.NODE_ENV === "production" ? os.cpus().length : 1;
     console.log(`Primary ${process.pid} is running. Forking ${numCPUs} workers...`);
     for (let i = 0; i < numCPUs; i++) {
         cluster.fork();
