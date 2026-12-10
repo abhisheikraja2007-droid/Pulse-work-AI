@@ -85,10 +85,11 @@ if (cluster.isPrimary) {
         cluster.fork();
     });
 } else {
+    const PORT = process.env.PORT || 3000;
     mongoose.connect(process.env.MONGO_URL).then(() => {
         console.log(`Worker ${process.pid} connected to MongoDB`);
-        server.listen(3000, () => {
-            console.log(`Worker ${process.pid} running API at http://localhost:3000`);
+        server.listen(PORT, () => {
+            console.log(`Worker ${process.pid} running API at http://localhost:${PORT}`);
         });
     }).catch((error) => {
         console.error("Could not start the application:", error.message);
